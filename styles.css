@@ -198,7 +198,7 @@ h2 { font-size: 1.75rem; margin: 3rem 0 1.1rem; padding-bottom: 0.5rem; border-b
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 .project:hover { border-color: color-mix(in srgb, var(--link) 45%, var(--line)); box-shadow: var(--shadow); }
-.kicker { margin: 0 0 0.35rem; color: var(--muted); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.kicker { margin: 0 0 0.35rem; color: var(--muted); font-size: 0.92rem; font-weight: 600; }
 .kicker.live { color: var(--link); }
 .project h2, .project h3 { margin: 0 0 0.45rem; padding: 0; border: 0; font-size: 1.3rem; }
 .project .desc { margin: 0 0 0.9rem; }

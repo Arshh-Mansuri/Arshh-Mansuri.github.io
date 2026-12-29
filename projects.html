@@ -3,82 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>projects | Arsh Mansuri</title>
-  <meta name="description" content="Public projects by Arsh Mansuri.">
+  <title>Projects | Arsh Mansuri</title>
+  <meta name="description" content="AI, app and data projects built by Arsh Mansuri.">
+  <link rel="canonical" href="https://arshh-mansuri.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Arsh Mansuri">
+  <meta property="og:description" content="AI, app and data projects built by Arsh Mansuri.">
+  <meta property="og:url" content="https://arshh-mansuri.github.io/projects.html">
+  <meta property="og:image" content="https://arshh-mansuri.github.io/assets/profile.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,560;8..60,650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
+  <a class="skip" href="#projects">Skip to content</a>
   <header class="top">
     <div class="top-inner">
       <a class="brand" href="index.html">Arsh Mansuri</a>
-      <nav aria-label="Site">
-        <a href="index.html">about</a>
-        <a href="projects.html" aria-current="page">projects</a>
-        <a href="cv.html">cv</a>
-      </nav>
+      <div class="top-right">
+        <nav aria-label="Site">
+          <a href="index.html">about</a>
+          <a href="projects.html" aria-current="page">projects</a>
+          <a href="cv.html">cv</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" hidden><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main id="projects">
     <h1>projects</h1>
-    <p>Public projects only. Private and client work is left off this page.</p>
-
-    <article class="project">
-      <p class="kicker">Live on the App Store</p>
-      <h3>OzNews</h3>
-      <p>Australian news app with a swipe feed. Articles and YouTube transcripts are ingested, summarised and searchable. FastAPI, React, LangChain, Pinecone.</p>
-      <p class="links"><a href="https://apps.apple.com/au/app/oznews/id6763734918">App Store</a><a href="https://github.com/Arshh-Mansuri/AI_agent_Oz_news">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">Mobile · TestFlight</p>
-      <h3>Protocol</h3>
-      <p>Fitness and nutrition tracker. Meals can be logged by text, photo or voice. Model routing cut API cost by about 45%. React Native, Gemini, Perplexity.</p>
-      <p class="links"><a href="https://www.youtube.com/watch?v=39GdipSoHrI">Demo</a><a href="https://github.com/Arshh-Mansuri/Protocol_App">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">Full stack</p>
-      <h3>LuxeRide</h3>
-      <p>Sydney chauffeur booking with live fare quotes, four vehicle classes, maps and Stripe checkout. Next.js, TypeScript, Supabase, Clerk.</p>
-      <p class="links"><a href="https://github.com/Arshh-Mansuri/Luxride">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">Live on the App Store</p>
-      <h3>Cookie Jar</h3>
-      <p>iOS app for saving quotes, posts and videos, then pulling one out at random. React Native, Expo, TypeScript, Supabase.</p>
-      <p class="links"><a href="https://apps.apple.com/au/app/cookiejar-daily-motivation/id6758530247">App Store</a><a href="https://github.com/Arshh-Mansuri/Cookie-Jar-IOS-app">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">RAG</p>
-      <h3>ImmiBuddy</h3>
-      <p>Ask questions across several PDFs and get answers tied to the source pages. Python, Streamlit, OpenAI, Pinecone, LangChain.</p>
-      <p class="links"><a href="https://youtu.be/_sxnMpNBjSk">Demo</a><a href="https://github.com/Arshh-Mansuri/Immibuddy_Streamlit">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">UTS iLab team project</p>
-      <h3>Agent harness router</h3>
-      <p>Routes Terminal-Bench tasks to one of three agent harnesses, with the model held constant. I led the routers, evaluation and safeguards. Python, Terminal-Bench, Langfuse.</p>
-      <p class="links"><a href="https://github.com/Arshh-Mansuri/MVP_experiments_Agentic_Harness_Router">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">Hackathon</p>
-      <h3>City of Sydney rents</h3>
-      <p>Microburbs hackathon work estimating weekly asking rents for City of Sydney flats, with and without a car space.</p>
-      <p class="links"><a href="https://github.com/Arshh-Mansuri/Microburbs_da">GitHub</a></p>
-    </article>
-    <article class="project">
-      <p class="kicker">Data engineering</p>
-      <h3>NYC taxi pipeline</h3>
-      <p>Databricks pipeline for NYC yellow and green taxi trips: ingest, data-quality rules, cleaning and Spark SQL analysis.</p>
-      <p class="links"><a href="https://github.com/Arshh-Mansuri/NYC-Taxi-Databricks">GitHub</a></p>
-    </article>
+    <p class="lede">Things I have built and can share publicly. Private and client work is left off this page.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects" hidden>
+      <button class="btn" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="btn" type="button" data-filter="ai" aria-pressed="false">AI</button>
+      <button class="btn" type="button" data-filter="apps" aria-pressed="false">Apps</button>
+      <button class="btn" type="button" data-filter="data" aria-pressed="false">Data</button>
+    </div>
+    <div class="grid">
+      <article class="project" data-tags="ai apps">
+        <p class="kicker live">Live on the App Store</p>
+        <h2>OzNews</h2>
+        <p class="desc">Australian news app with a swipe feed that peaked at #17 in News in Australia. Articles and YouTube transcripts are ingested, summarised and searchable.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>LangChain</li><li>Pinecone</li></ul>
+        <p class="links"><a href="https://apps.apple.com/au/app/oznews/id6763734918" aria-label="OzNews: App Store">App Store</a><a href="https://github.com/Arshh-Mansuri/AI_agent_Oz_news" aria-label="OzNews: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="ai apps">
+        <p class="kicker">Mobile · TestFlight</p>
+        <h2>Protocol</h2>
+        <p class="desc">Fitness and nutrition tracker. Meals can be logged by text, photo or voice. Model routing cut AI cost per request by 45%.</p>
+        <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Gemini</li><li>Perplexity</li></ul>
+        <p class="links"><a href="https://www.youtube.com/watch?v=39GdipSoHrI" aria-label="Protocol: Demo">Demo</a><a href="https://github.com/Arshh-Mansuri/Protocol_App" aria-label="Protocol: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="apps">
+        <p class="kicker live">Live on the App Store</p>
+        <h2>Cookie Jar</h2>
+        <p class="desc">iOS app for saving quotes, posts and videos, then pulling one out at random. 100+ downloads.</p>
+        <ul class="tags" aria-label="Technologies"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Supabase</li></ul>
+        <p class="links"><a href="https://apps.apple.com/au/app/cookiejar-daily-motivation/id6758530247" aria-label="Cookie Jar: App Store">App Store</a><a href="https://github.com/Arshh-Mansuri/Cookie-Jar-IOS-app" aria-label="Cookie Jar: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="ai">
+        <p class="kicker">UTS iLab team project</p>
+        <h2>Sorting Hat</h2>
+        <p class="desc">Agent harness router that sends Terminal-Bench tasks to one of three agent harnesses, with the model held constant. I led the routers, evaluation and safeguards.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>Docker</li><li>Terminal-Bench</li><li>Langfuse</li></ul>
+        <p class="links"><a href="https://github.com/Arshh-Mansuri/MVP_experiments_Agentic_Harness_Router" aria-label="Sorting Hat: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="apps">
+        <p class="kicker">Full stack</p>
+        <h2>LuxeRide</h2>
+        <p class="desc">Sydney chauffeur booking with live fare quotes, four vehicle classes, maps and Stripe checkout.</p>
+        <ul class="tags" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Stripe</li><li>Clerk</li></ul>
+        <p class="links"><a href="https://github.com/Arshh-Mansuri/Luxride" aria-label="LuxeRide: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="ai">
+        <p class="kicker">RAG</p>
+        <h2>ImmiBuddy</h2>
+        <p class="desc">Ask questions across several PDFs and get answers tied to the source pages.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>Streamlit</li><li>OpenAI</li><li>Pinecone</li><li>LangChain</li></ul>
+        <p class="links"><a href="https://youtu.be/_sxnMpNBjSk" aria-label="ImmiBuddy: Demo">Demo</a><a href="https://github.com/Arshh-Mansuri/Immibuddy_Streamlit" aria-label="ImmiBuddy: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="data">
+        <p class="kicker">Data engineering</p>
+        <h2>NYC taxi pipeline</h2>
+        <p class="desc">Databricks pipeline for NYC yellow and green taxi trips: ingest, data-quality rules, cleaning and Spark SQL analysis.</p>
+        <ul class="tags" aria-label="Technologies"><li>Databricks</li><li>PySpark</li><li>Spark SQL</li><li>Delta Lake</li></ul>
+        <p class="links"><a href="https://github.com/Arshh-Mansuri/NYC-Taxi-Databricks" aria-label="NYC taxi pipeline: GitHub">GitHub</a></p>
+      </article>
+      <article class="project" data-tags="data">
+        <p class="kicker">Hackathon</p>
+        <h2>City of Sydney rents</h2>
+        <p class="desc">Microburbs hackathon work estimating weekly asking rents for City of Sydney flats, with and without a car space.</p>
+        <p class="links"><a href="https://github.com/Arshh-Mansuri/Microburbs_da" aria-label="City of Sydney rents: GitHub">GitHub</a></p>
+      </article>
+    </div>
   </main>
 
   <footer>
-    <p>Arsh Mansuri · Sydney, NSW</p>
+    <p>© 2026 Arsh Mansuri · Sydney, NSW</p>
+    <p class="footer-links"><a href="mailto:arshashfaqhuseinmansuri@gmail.com">Email</a><a href="https://github.com/Arshh-Mansuri">GitHub</a><a href="https://www.linkedin.com/in/arsh-mansuri-1a67b1246">LinkedIn</a></p>
   </footer>
+  <script src="site.js"></script>
 </body>
 </html>

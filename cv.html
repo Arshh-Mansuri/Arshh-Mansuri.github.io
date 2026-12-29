@@ -3,74 +3,226 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>cv | Arsh Mansuri</title>
-  <meta name="description" content="Education, experience and skills for Arsh Mansuri.">
+  <title>CV | Arsh Mansuri</title>
+  <meta name="description" content="View and download the CV of Arsh Mansuri: experience, education, projects and skills.">
+  <link rel="canonical" href="https://arshh-mansuri.github.io/cv.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CV | Arsh Mansuri">
+  <meta property="og:description" content="View and download the CV of Arsh Mansuri: experience, education, projects and skills.">
+  <meta property="og:url" content="https://arshh-mansuri.github.io/cv.html">
+  <meta property="og:image" content="https://arshh-mansuri.github.io/assets/profile.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,560;8..60,650&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-  <a class="skip" href="#cv">Skip to cv</a>
+  <a class="skip" href="#cv">Skip to content</a>
   <header class="top">
     <div class="top-inner">
       <a class="brand" href="index.html">Arsh Mansuri</a>
-      <nav aria-label="Site">
-        <a href="index.html">about</a>
-        <a href="projects.html">projects</a>
-        <a href="cv.html" aria-current="page">cv</a>
-      </nav>
+      <div class="top-right">
+        <nav aria-label="Site">
+          <a href="index.html">about</a>
+          <a href="projects.html">projects</a>
+          <a href="cv.html" aria-current="page">cv</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" hidden><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main id="cv">
-    <h1>cv</h1>
-    <p>Sydney, NSW · <a href="mailto:arshashfaqhuseinmansuri@gmail.com">arshashfaqhuseinmansuri@gmail.com</a></p>
+    <div class="cv-head">
+      <div>
+        <h1>cv</h1>
+        <p class="lede">Updated December 2026 · 2 pages</p>
+      </div>
+      <p class="actions">
+        <a class="btn" href="assets/Arsh_Mansuri_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Open PDF</a>
+        <a class="btn primary" href="assets/Arsh_Mansuri_CV.pdf" download="Arsh_Mansuri_CV.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download PDF</a>
+      </p>
+    </div>
 
-    <h2>education</h2>
-    <article class="school">
-      <p class="meta">Feb 2025 – Nov 2026 · Sydney</p>
-      <h3>Master of Data Science and Innovation</h3>
-      <p>University of Technology Sydney. Major: Artificial Intelligence. Completed November 2026. GPA 6.27/7.</p>
-    </article>
-    <article class="school">
-      <p class="meta">Feb 2020 – May 2024 · Ahmedabad</p>
-      <h3>Bachelor of Computer Science and Engineering</h3>
-      <p>Ahmedabad University. Graduated May 2024. GPA 3.14/4.</p>
-    </article>
+    <div id="viewer">
+      <div class="viewer-bar" id="viewer-bar" role="group" aria-label="CV viewer controls" hidden>
+        <div class="segmented" role="group" aria-label="View">
+          <button type="button" data-view="pdf" aria-pressed="true">PDF view</button>
+          <button type="button" data-view="text" aria-pressed="false">Text view</button>
+        </div>
+        <div class="controls" id="controls">
+          <div class="group" role="group" aria-label="Pages">
+            <button class="btn icon-btn" id="prev-page" type="button" aria-label="Previous page" title="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+            <span class="readout" id="page-label" role="status">1 / 2</span>
+            <button class="btn icon-btn" id="next-page" type="button" aria-label="Next page" title="Next page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          </div>
+          <div class="group" role="group" aria-label="Zoom">
+            <button class="btn icon-btn" id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+            <button class="readout" id="zoom-reset" type="button" title="Fit to width">100%</button>
+            <button class="btn icon-btn" id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+          </div>
+        </div>
+      </div>
 
-    <h2>experience</h2>
-    <article class="role">
-      <p class="meta">Apr 2026 – present</p>
-      <h3>AI/ML Engineer Intern</h3>
-      <p>Venue IQ</p>
-      <p>Restaurant platform. Dashboard and data integrations across Xero, Deputy and Lightspeed, plus an agent that answers questions from the business data.</p>
-    </article>
-    <article class="role">
-      <p class="meta">Apr 2026 – present</p>
-      <h3>IT Support Technician</h3>
-      <p>Rex Technologies · part-time</p>
-      <p>Support for Imperial Brands and Sanofi. Tickets in ServiceNow, devices, accounts and access.</p>
-    </article>
-    <article class="role">
-      <p class="meta">May 2026 – Jul 2026</p>
-      <h3>Data Center Operative</h3>
-      <p>Google data center via DSV</p>
-      <p>Racked servers and tested copper and fibre links at Huntingwood, under site procedures.</p>
-    </article>
-    <article class="role">
-      <p class="meta">Jun 2024 – Aug 2024</p>
-      <h3>Software Engineer</h3>
-      <p>COAxn Technology</p>
-      <p>FastAPI services, a labelling tool, and ticket data pulled into internal dashboards.</p>
-    </article>
+      <div id="pdf-view">
+        <p class="mobile-hint" id="mobile-hint" hidden>Reading on a phone? <button type="button" id="hint-text">Switch to text view</button></p>
+        <div class="cv-stage" id="cv-stage" tabindex="0" role="region" aria-label="CV document">
+          <div class="cv-pages" id="cv-pages">
+            <img src="assets/cv-1.webp" width="1786" height="2526" alt="Page 1 of Arsh Mansuri's CV: profile, skills and experience. The full text is in text view.">
+            <img src="assets/cv-2.webp" width="1786" height="2526" alt="Page 2 of Arsh Mansuri's CV: education, projects and achievements. The full text is in text view.">
+          </div>
+        </div>
+      </div>
 
-    <h2>skills</h2>
-    <p>Python, TypeScript, React, Next.js, React Native, FastAPI, SQL, PostgreSQL, Supabase, Pinecone, Databricks, PySpark, LangChain, Azure, AWS.</p>
+      <div class="cv-text" id="text-view">
+        <h2>profile</h2>
+        <p>I'm a data and AI builder who enjoys turning messy data into tools people actually use. At Venue IQ I developed a hospitality analytics platform largely solo, bringing data from 4 systems into one dashboard the owners check every day. I completed a Master of Data Science and Innovation (Major: Artificial Intelligence) at UTS with a WAM of 89.77 and published 2 apps on the Apple App Store. I'm looking for a software, data or AI role where I can ship features real people rely on and learn from senior engineers. I work with Claude Code and Cursor every day, and I review and test what they produce before it goes live.</p>
+
+        <h2>skills</h2>
+        <dl class="skills">
+          <dt>Programming</dt><dd>Python, SQL, TypeScript, JavaScript, C#</dd>
+          <dt>Software</dt><dd>FastAPI, Django, Flask, React, Next.js, React Native (Expo), REST APIs, Pytest</dd>
+          <dt>AI and ML</dt><dd>LLM APIs and tool calling, RAG, LangChain, OpenAI, Gemini, Pinecone, Langfuse, scikit-learn, XGBoost, LightGBM</dd>
+          <dt>Data</dt><dd>ELT pipelines, data validation, Pandas, PostgreSQL / Supabase, MySQL, Databricks, PySpark, Spark SQL, Power BI</dd>
+          <dt>Cloud and Delivery</dt><dd>AWS (S3, EC2, Lambda, RDS), Azure, Docker, CI/CD (GitHub Actions, Vercel), Linux, Git</dd>
+          <dt>AI-Assisted Development</dt><dd>Claude Code, Cursor, OpenCode, with human review and testing before release</dd>
+        </dl>
+
+        <h2>experience</h2>
+        <article class="entry">
+          <div class="entry-head"><h3>AI/ML Engineer Intern</h3><span class="when">Apr 2026 – Present</span></div>
+          <p class="where">Venue IQ · Canberra, ACT (Hybrid)</p>
+          <p class="summary">Hospitality analytics platform. I built its data platform largely solo (TypeScript, PostgreSQL / Supabase, Inngest, Vercel).</p>
+          <ul>
+            <li>Engineered 17 scheduled <strong>data pipelines</strong> that load data from 4 systems (Xero, Deputy, Lightspeed, OpenTable) into one PostgreSQL schema.</li>
+            <li>Created a custom <strong>web dashboard</strong> showing who has clocked in, today's revenue and tomorrow's forecast from a LightGBM model I trained; the owners check it every day.</li>
+            <li>Agreed labour-cost rules with the owner, converting each salary into a per-day cost and combining it with hourly timesheets for one true daily figure.</li>
+            <li>Reconciled about 5,900 point-of-sale transactions against the source system, with zero missing.</li>
+            <li>Diagnosed a data feed that had failed silently for 8 days and added freshness checks that flag gaps within hours.</li>
+            <li>Introduced a daily summary layer that cut the rows each dashboard reads by 20–35x.</li>
+            <li>Wrote 105 <strong>automated tests</strong> across 11 suites that run in every deployment, so failing changes stop before production.</li>
+            <li>Designed a Claude <strong>text-to-SQL assistant</strong>, now in development, with read-only queries and schema grounding so answers trace to real figures.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>IT Support Technician (Part-time)</h3><span class="when">Apr 2026 – Present</span></div>
+          <p class="where">Rex Technologies (at Imperial Brands &amp; Sanofi) · Sydney, NSW</p>
+          <p class="summary">Managed IT services provider. I support staff at 2 enterprise clients, onsite and remotely.</p>
+          <ul>
+            <li>Resolved 20–50 IT requests a week for 100–300 staff, prioritising every ticket in <strong>ServiceNow</strong> by urgency and priority.</li>
+            <li>Imaged and deployed 50+ devices for new starters, movers and leavers, and managed accounts and devices in Entra ID, Active Directory and Intune.</li>
+            <li>Authored step-by-step guides for recurring problems, so staff can fix them without waiting for help.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>Data Center Operative</h3><span class="when">May 2026 – Jul 2026</span></div>
+          <p class="where">Google Data Center (contracted via DSV) · Huntingwood, NSW</p>
+          <p class="summary">Contract role building out physical infrastructure at a Google data centre.</p>
+          <ul>
+            <li>Racked 80+ servers across 20+ racks in a crew of 10+ technicians, with a 100% safety record.</li>
+            <li>Verified 300+ copper and fibre links, with 100% passing link tests.</li>
+            <li>Closed 150+ tickets in total over 3 months, with an average turnaround under 24 hours.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>Software Engineer</h3><span class="when">May 2024 – Aug 2024</span></div>
+          <p class="where">COAxn Technology · Ahmedabad, India</p>
+          <p class="summary">Software engineer in an Agile team developing production data services.</p>
+          <ul>
+            <li>Implemented <strong>FastAPI services</strong> for real-time data processing on Azure Virtual Machines, achieving API responses under 200 milliseconds.</li>
+            <li>Developed an auto-annotation tool that cut manual dataset labelling by 70%.</li>
+            <li>Integrated the Zendesk API into internal dashboards, giving engineers visibility of customer-reported issues.</li>
+          </ul>
+        </article>
+
+        <h2>education</h2>
+        <article class="entry">
+          <div class="entry-head"><h3>Master of Data Science and Innovation, Major: Artificial Intelligence</h3><span class="when">Feb 2025 – Nov 2026</span></div>
+          <p class="where">University of Technology Sydney · Sydney, NSW</p>
+          <ul>
+            <li>Completed in November 2026 with a GPA of 6.27/7 (WAM 89.77).</li>
+            <li>Achieved a High Distinction in Statistical Thinking for Data Science.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>Bachelor of Computer Science and Engineering</h3><span class="when">Mar 2020 – May 2024</span></div>
+          <p class="where">Ahmedabad University · Ahmedabad, India</p>
+          <ul>
+            <li>Graduated in May 2024 with a GPA of 3.14/4.</li>
+          </ul>
+        </article>
+
+        <h2>projects</h2>
+        <article class="entry">
+          <div class="entry-head"><h3>OzNews</h3></div>
+          <p class="where">Personal Project · Python, FastAPI, React, LangChain, OpenAI, Pinecone</p>
+          <ul>
+            <li>Launched an Australian news app on the App Store, where it peaked at #17 in News in Australia.</li>
+            <li>Automated news collection across articles and YouTube transcripts, with a human-approval step before publishing.</li>
+            <li>Engineered a <strong>RAG</strong> layer that answers natural-language questions and cites the source articles and videos.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>Sorting Hat</h3></div>
+          <p class="where">UTS iLab Team Project · Python, Docker, Terminal-Bench, Langfuse</p>
+          <ul>
+            <li>Built an <strong>evaluation harness</strong> that runs Terminal-Bench tasks in Docker and records each result and cost.</li>
+            <li>Compared 6 routing methods across 3 agent harnesses with cross-validation; none beat the best single harness.</li>
+            <li>Established Langfuse tracing for every run, plus budget guards and a hook that blocks API keys from commits.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>Protocol</h3></div>
+          <p class="where">Personal Project · React Native, Expo, TypeScript, Gemini, Perplexity</p>
+          <ul>
+            <li>Routed meal-logging requests across 2 AI tiers, cutting AI cost per request by 45%.</li>
+            <li>Shipped the fitness app to beta via TestFlight, with meal logging by text, photo or voice.</li>
+            <li>Combined workouts, nutrition, water intake and streaks into a single daily score out of 100.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>LuxeRide</h3></div>
+          <p class="where">Personal Project · Next.js, TypeScript, Supabase, Google Maps, Stripe, Clerk</p>
+          <ul>
+            <li>Coded real-time fare quotes for 4 vehicle classes from Google Maps distances, including GST and add-ons.</li>
+            <li>Integrated Clerk sign-in and Stripe payments for an end-to-end quote, booking and payment flow.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>ImmiBuddy</h3></div>
+          <p class="where">Personal Project · Python, Streamlit, OpenAI, LangChain, Pinecone</p>
+          <ul>
+            <li>Assembled a <strong>RAG</strong> pipeline over Australian immigration policy PDFs that returns source-grounded answers.</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="entry-head"><h3>NYC Taxi Pipeline</h3></div>
+          <p class="where">Databricks, PySpark, Spark SQL, Delta Lake</p>
+          <ul>
+            <li>Transformed raw yellow and green taxi trips into Delta tables, joined with borough and zone details.</li>
+            <li>Defined <strong>validation rules</strong> and capped outliers at P99.9 thresholds, removing under 10% of records.</li>
+          </ul>
+        </article>
+
+        <h2>achievements and activities</h2>
+          <ul>
+            <li>Published 2 apps on the Apple App Store: OzNews and Cookie Jar (100+ downloads).</li>
+            <li>Competed solo in the Microburbs Hackathon, analysing the City of Sydney's gap to its 27% tree canopy target with Python, SQL and Power BI.</li>
+          </ul>
+
+        <h2>references</h2>
+        <p>Available on request.</p>
+      </div>
+    </div>
   </main>
 
   <footer>
-    <p>Arsh Mansuri · Sydney, NSW</p>
+    <p>© 2026 Arsh Mansuri · Sydney, NSW</p>
+    <p class="footer-links"><a href="mailto:arshashfaqhuseinmansuri@gmail.com">Email</a><a href="https://github.com/Arshh-Mansuri">GitHub</a><a href="https://www.linkedin.com/in/arsh-mansuri-1a67b1246">LinkedIn</a></p>
   </footer>
+  <script src="site.js"></script>
+  <script src="cv.js"></script>
 </body>
 </html>
